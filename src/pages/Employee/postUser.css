@@ -1,0 +1,56 @@
+/* Centering and Layout */
+.center-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(to right, #e0f7fa, #f1f8e9);
+  padding: 20px;
+}
+
+/* Card Styling */
+.center-form form {
+  background-color: #ffffff;
+  padding: 30px;
+  max-width: 500px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+  border: none;
+}
+
+/* Form Fields */
+.center-form .form-control {
+  margin-bottom: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  transition: all 0.2s ease-in-out;
+}
+
+.center-form .form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Heading */
+.center-form h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+/* Button Styling */
+.center-form .btn-primary {
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  background-color: #007bff;
+  border: none;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.center-form .btn-primary:hover {
+  background-color: #0056b3;
+}

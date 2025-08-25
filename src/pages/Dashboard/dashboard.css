@@ -1,0 +1,28 @@
+.dashboard-container {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.dashboard-title {
+  font-weight: 700;
+  color: #343a40;
+}
+
+.custom-table thead {
+  background-color: #343a40;
+  color: #ffffff;
+}
+
+.custom-table th,
+.custom-table td {
+  vertical-align: middle;
+  text-align: center;
+  font-size: 15px;
+}
+
+.custom-table tbody tr:hover {
+  background-color: #f1f1f1;
+  transition: background-color 0.3s ease;
+}

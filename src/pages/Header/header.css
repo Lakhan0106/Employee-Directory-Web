@@ -1,0 +1,26 @@
+/* header.css */
+
+.brand-text {
+  font-size: 1.3rem;
+  color: #fff !important;
+}
+
+.nav-links .nav-link {
+  font-weight: 500;
+  margin-left: 1rem;
+  color: #e2e6ea !important;
+  transition: color 0.3s ease;
+}
+
+.nav-links .nav-link:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+
+@media (max-width: 576px) {
+    .navbar .nav-link{
+        margin-right: 0;;
+    }
+    
+}
