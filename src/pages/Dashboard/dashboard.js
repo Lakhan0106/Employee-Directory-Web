@@ -1,9 +1,11 @@
 import React, { useEffect, useState } from 'react';
 import { Button, Col, Container, Row, Table, Card } from 'react-bootstrap';
 import './dashboard.css'; // (We’ll add a few custom styles here)
+import { useNavigate } from 'react-router-dom';
 
 const Dashboard = () => {
   const [employees, setEmployees] = useState([]);
+  const navigate = useNavigate();
 
   useEffect(() => {
     const fetchEmployees = async () => {
@@ -36,6 +38,10 @@ const Dashboard = () => {
     }
   }
 
+  const handleUpdate = (employeeId)=>{
+    navigate(`/employee/${employeeId}`);
+  }
+
   return (
     <Container className='dashboard-container'>
       <Row className="justify-content-center mb-4">
@@ -66,7 +72,7 @@ const Dashboard = () => {
                       <td>{employee.phone}</td>
                       <td>{employee.department}</td>
                       <td>
-                        <Button variant="outline-primary" size="sm" className="me-2">Update</Button>
+                        <Button variant="outline-primary" size="sm" className="me-2" onClick={()=>handleUpdate(employee.id)}>Update</Button>
                         <Button variant="outline-danger" size="sm" onClick={() => handleDelete(employee.id)}>Delete</Button>
                       </td>
                     </tr>
